@@ -1,0 +1,7 @@
+fastapi>=0.141
+uvicorn[standard]>=0.52
+sqlalchemy>=2.0
+pymupdf>=1.28
+openai>=2.0
+python-multipart>=0.0.9
+pydantic-settings>=2.0
